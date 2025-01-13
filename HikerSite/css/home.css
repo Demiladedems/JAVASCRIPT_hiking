@@ -1,0 +1,151 @@
+
+
+body,ul,li{
+    margin: 0%;
+    padding: 0%;
+    border: 0;
+}
+
+body {
+    font-family: 'Jersey 10';
+    background-image: url("../img/mountainBack.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #72c7f3;
+}
+
+/*Menu CSS*/
+
+body ul{
+    list-style-type: none;
+}
+
+div{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.leftMenu {
+    justify-content: left;
+    display: flex;
+}
+
+.leftMenu > ul{
+    background-color: rgb(138, 62, 32);
+    flex-basis: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    z-index: 98;
+    max-width: fit-content;
+    min-width: 60%;
+    max-height: 5vh;
+    position: absolute;
+    position: right 5vw;
+}
+
+.icon{
+    height: 6vh;
+}
+
+.leftMenu ul li a{
+    color:rgb(210, 217, 219);
+    font-size: 2vw;
+    text-decoration: none;
+}
+
+.leftMenu ul ul{
+    display: none;
+}
+
+.leftMenu li{
+    justify-content: left;
+}
+
+.leftMenu ul ul a{
+    display: flex;
+    font-size: 1.5vw;
+    text-decoration: none;
+    background: rgb(138, 62, 32);
+    padding: 5px 10px;
+    margin-left: -10px;
+}
+
+.leftMenu ul>li:hover>ul{
+    position: fixed;
+    display: block;
+}
+
+.leftMenu ul>ul>li:hover>ul{
+    position: fixed;
+    display: block;
+}
+
+.leftMenu li a:hover {
+    color: rgb(255, 156, 50);
+}
+
+.rightMenu > ul{
+    background-color: rgb(138, 62, 32);
+    flex-basis: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    z-index: 99;
+    max-width: fit-content;
+    min-width: 60%;
+    max-height: 5vh;
+    padding-bottom: 2%;
+}
+
+.rightMenu > ul > li> a{
+    color:rgb(210, 217, 219);
+    font-size: 1.5vw;
+    margin: 1vw;
+}
+
+.rightMenu li a:hover {
+    color: rgb(255, 156, 50);
+}
+
+
+/*Opening Page CSS*/
+
+.title{
+    display: block;
+    text-align: center;
+}
+
+.title h1{
+    color: rgb(138, 62, 32);
+    text-shadow: 2px 2px #000000;
+    font-size: 4vw;
+}
+
+.title h2{
+    padding: 0%;
+    margin-top: -5%;
+    color: rgb(167, 74, 74);
+    font-size: 2vw;
+    text-shadow: 1px 1px #000000;
+    position: relative;
+}
+
+.animation{
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    margin-top: 25vh;
+}
+
+/*Alt Page Css*/
+
+.text{
+    margin-left: 10vw;
+    margin-right: 10vw;
+    color: rgb(103, 47, 47);
+    font-size: 2vw;
+    text-shadow: .06vw .06vh  #000000;
+    position: relative;
+}
