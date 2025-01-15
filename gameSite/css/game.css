@@ -1,0 +1,130 @@
+
+/*Game CSS*/
+
+.score{
+    color: rgb(247, 247, 247);
+    text-shadow: 1px 1px #000000;
+    font-size: 2vw;
+    margin-left: 2vw;
+    background-color: rgb(138, 62, 32);
+    max-width: fit-content;
+}
+
+.gameWindow{
+    position: fixed;
+    bottom: 10px;
+    left: 100px;
+}
+
+
+
+
+
+/*Menu CSS*/
+
+body,ul,li{
+    margin: 0%;
+    padding: 0%;
+    border: 0;
+}
+
+body {
+    font-family: 'Jersey 10';
+    background-image: url("../img/mountainBack.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #72c7f3;
+}
+
+body ul{
+    list-style-type: none;
+}
+
+div{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.leftMenu {
+    justify-content: left;
+    display: flex;
+}
+
+.leftMenu > ul{
+    background-color: rgb(138, 62, 32);
+    flex-basis: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    z-index: 98;
+    max-width: fit-content;
+    min-width: 60%;
+    max-height: 5vh;
+    position: absolute;
+    position: right 5vw;
+}
+
+.icon{
+    height: 6vh;
+}
+
+.leftMenu ul li a{
+    color:rgb(210, 217, 219);
+    font-size: 2vw;
+    text-decoration: none;
+}
+
+.leftMenu ul ul{
+    display: none;
+}
+
+.leftMenu li{
+    justify-content: left;
+}
+
+.leftMenu ul ul a{
+    display: flex;
+    font-size: 1.5vw;
+    text-decoration: none;
+    background: rgb(138, 62, 32);
+    padding: 5px 10px;
+    margin-left: -10px;
+}
+
+.leftMenu ul>li:hover>ul{
+    position: fixed;
+    display: block;
+}
+
+.leftMenu ul>ul>li:hover>ul{
+    position: fixed;
+    display: block;
+}
+
+.leftMenu li a:hover {
+    color: rgb(255, 156, 50);
+}
+
+.rightMenu > ul{
+    background-color: rgb(138, 62, 32);
+    flex-basis: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    z-index: 99;
+    max-width: fit-content;
+    min-width: 60%;
+    max-height: 5vh;
+    padding-bottom: 2%;
+}
+
+.rightMenu > ul > li> a{
+    color:rgb(210, 217, 219);
+    font-size: 1.5vw;
+    margin: 1vw;
+}
+
+.rightMenu li a:hover {
+    color: rgb(255, 156, 50);
+}
