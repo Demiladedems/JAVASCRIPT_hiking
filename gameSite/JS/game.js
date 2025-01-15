@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+var cloud = new Image();
+cloud.srcm = ""
+=======
 //Used The ZyLab to figure this all out
 
 let timerId = null;
@@ -40,3 +44,4 @@ function jump() {
     img.style.left = imgX + "px";
     img.style.top = imgY + "px";
 }
+>>>>>>> f9c6c3deb9faf537f866417cb4779d72500c6b93
