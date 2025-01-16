@@ -41,8 +41,8 @@ function ascend(jdistance, fdistance) {
     direction = "+"
     let hikerY = parseInt(hiker.style.top);
     /*
-    if(hikerY <= (fdistance+(jdistance/2))) {hiker.src = "gameSite\img\HikerJumpf1.png";}
-    if(hikerY >= (fdistance+(jdistance/2))) {hiker.src = "gameSite\img\HikerJumpf2.png";}
+    if(hikerY <= (fdistance+(jdistance/2))) {hiker.src = "../img/HikerJumpf1.png";}
+    if(hikerY >= (fdistance+(jdistance/2))) {hiker.src = "../img/HikerJumpf2.png";}
     */
     timerJump = setInterval(function() {
         if (direction === "+") {hikerY-=2;}
@@ -54,7 +54,7 @@ function ascend(jdistance, fdistance) {
         if (hikerY == fdistance) {
             clearInterval(timerJump);
             jumping = false;
-            //hiker.src = "gameSite\img\HikerNeutral.png";
+            //hiker.src = "../img/HikerNeutral.png";
         }
     }, 5);
 };

@@ -10,7 +10,7 @@ canvas.height = window.innerHeight;
 var layers = [
     { src: 'img/cloud_lonely.png', speed: 1 }, //smaller speed number slower it's in the background
     { src: 'img/glacial_mountains.png', speed: 2 }, // middle layer goes at a slightly faster speed 
-    { src: 'img/Ice_Platform.png', speed: 4 } // foreground and it moves the fastest
+    { src: 'img/Ice_Platform.png', speed: 30 } // foreground and it moves the fastest
 ]
 
 var images = []; //array that holds the images for each layer after loop
@@ -25,8 +25,6 @@ layers.forEach((layer, index) => {
 
 images[2].id = 'platform';
 
-let scrollSpeed = 10; // Pixels per frame
-let xOffset = 0;
 
 function draw() {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -44,10 +42,10 @@ function draw() {
         }
         else if (index==2){
             //Draw the first instance of the image
-        ctx.drawImage(img, offset[index], 0, 50, 10);
+        ctx.drawImage(img, offset[index], 800, 125, 25);
 
         // Draw the second instance for seamless looping
-        ctx.drawImage(img, offset[index] + canvas.width, 0, 50, 10);
+        ctx.drawImage(img, offset[index] + canvas.width, 800, 125, 25);
         }
         offset[index] -= speed;
 
