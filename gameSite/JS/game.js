@@ -1,75 +1,59 @@
-<<<<<<< HEAD
-var cloud = new Image();
-cloud.srcm = ""
-=======
-//Used The ZyLab to figure this all out
+var jumping = false;
+let timerJump = null;
 
-let timerId = null;
+document.addEventListener("DOMContentLoaded", function(){
+    const hiker = document.querySelector(".character img");
+    if (!hiker.style.top) {
+        hiker.style.top = "0px";
+    }
 
-window.addEventListener("DOMContentLoaded", function() {
-   document.addEventListener("click", jump);
+    document.addEventListener("keydown", function(check){
+    if (check.key === " ") { 
+        if(jumping == false){
+        jump();
+        }
+        }
+    })
 });
 
-
 function jump(){
-    const img = document.querySelector("#characterImage");
-    // Determine location of image
-    let imgX = parseInt(img.style.left);
-    let imgY = parseInt(img.style.top);
+    const hiker = document.querySelector(".character img");
+    let base = parseInt(hiker.style.top);
+    let jumpdistance = base - 250;
+    let falldistance = base;
+    if(jumping == false){
+        jumping = true;
 
-    imgX++;
-    imgY++;
+        clearInterval(timerJump);
 
-    img.style.left = imgX + "px";
-    img.style.top = imgY + "px";
+        ascend(jumpdistance, falldistance)
+    };
 }
 
-/*
-function jump(){
-    const img = document.querySelector("#characterImage");
-    // Determine location of image
-    let imgX = parseInt(img.style.left);
-    let imgY = parseInt(img.style.top);
+function ascend(jdistance, fdistance) {
+    const hiker = document.querySelector(".character img");
 
-    apex = imgY + 30;
-    if(timerId != null){clearInterval(timerId);}
-    timerId = setInterval(function() {moveImage(0,apex)}, 10);
-    timerId = setInterval(function() {moveImage(0,imgY)}, 10);
-}
-
-function moveImage(x, y) {
-    const img = document.querySelector("#characterImage");
-    // Determine location of image
-    let imgX = parseInt(img.style.left);
-    let imgY = parseInt(img.style.top);
-
-    // Determine (x,y) coordinates that center the image 
-    // around the clicked (x, y) coords
-    const centerX = Math.round(x - (img.width / 2));
-    const centerY = Math.round(y - (img.height / 2));
-
-    // TODO: Add code here
-
-    if(imgX == centerX && imgY == centerY){
-        clearInterval(timerId);
-        timerId = null;
+    if (!hiker) {
+        console.error("Hiker image not found!");
+        return;
+    }
+    direction = "+"
+    let hikerY = parseInt(hiker.style.top);
+    /*
+    if(hikerY <= (fdistance+(jdistance/2))) {hiker.src = "gameSite\img\HikerJumpf1.png";}
+    if(hikerY >= (fdistance+(jdistance/2))) {hiker.src = "gameSite\img\HikerJumpf2.png";}
+    */
+    timerJump = setInterval(function() {
+        if (direction === "+") {hikerY-=2;}
+        if (direction === "-") {hikerY+=2;}
+        hiker.style.top = hikerY + "px";
+        if (hikerY == jdistance) {
+            direction = "-";
         }
-
-    // Move 1 pixel in both directions toward the click
-    if (imgX < centerX) {
-        imgX++;
-    }
-    else if (imgX > centerX) {
-        imgX--;
-    }
-
-    if (imgY < centerY) {
-        imgY++;
-    }
-    else if (imgY > centerY) {
-        imgY--;
-    }
-
-    img.style.left = imgX + "px";
-    img.style.top = imgY + "px";
-}
+        if (hikerY == fdistance) {
+            clearInterval(timerJump);
+            jumping = false;
+            //hiker.src = "gameSite\img\HikerNeutral.png";
+        }
+    }, 5);
+};
