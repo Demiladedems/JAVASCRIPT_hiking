@@ -7,6 +7,8 @@ const ctx = canvas.getContext('2d');
 canvas.width = window.innerWidth;
 canvas.height = window.innerHeight;
 
+var w = window.innerHeight * 0.97;
+
 var layers = [
     { src: 'img/cloud_lonely.png', speed: 1 }, //smaller speed number slower it's in the background
     { src: 'img/glacial_mountains.png', speed: 2 }, // middle layer goes at a slightly faster speed 
@@ -42,10 +44,10 @@ function draw() {
         }
         else if (index==2){
             //Draw the first instance of the image
-        ctx.drawImage(img, offset[index], 800, 125, 25);
+        ctx.drawImage(img, offset[index], w, 300, 25);
 
         // Draw the second instance for seamless looping
-        ctx.drawImage(img, offset[index] + canvas.width, 800, 125, 25);
+        ctx.drawImage(img, offset[index] + canvas.width, w, 300, 25);
         }
         offset[index] -= speed;
 
