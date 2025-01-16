@@ -128,3 +128,16 @@ div{
 .rightMenu li a:hover {
     color: rgb(255, 156, 50);
 }
+
+#mountainBackground{
+    position: absolute;    /* Absolute positioning for full-width scrolling */
+    top: 0;
+    left: 0;
+    width: 100%;           /* Full width of the screen */
+    height: 100%;          /* Full height of the screen */
+    background-image: url('https://via.placeholder.com/3000x500'); /* Example large image */
+    background-repeat: repeat-x;  /* Repeat the image horizontally */
+    background-position: 0;
+    z-index: -1;  
+ 
+}
