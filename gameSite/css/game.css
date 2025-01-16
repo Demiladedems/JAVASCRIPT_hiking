@@ -21,7 +21,9 @@
 }
 
 
-
+.character img{
+    height: 30vh;
+}
 
 
 /*Menu CSS*/
