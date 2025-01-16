@@ -24,7 +24,6 @@ layers.forEach((layer, index) => {
 });
 
 images[2].id = 'platform';
-console.log(images[2].id);
 
 let scrollSpeed = 10; // Pixels per frame
 let xOffset = 0;

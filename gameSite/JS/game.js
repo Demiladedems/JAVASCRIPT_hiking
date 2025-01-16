@@ -4,7 +4,7 @@ let timerJump = null;
 document.addEventListener("DOMContentLoaded", function(){
     const hiker = document.querySelector(".character img");
     if (!hiker.style.top) {
-        hiker.style.top = "0px";
+        hiker.style.top = "600px";
     }
 
     document.addEventListener("keydown", function(check){
@@ -31,6 +31,7 @@ function jump(){
 }
 
 function ascend(jdistance, fdistance) {
+    
     const hiker = document.querySelector(".character img");
 
     if (!hiker) {
