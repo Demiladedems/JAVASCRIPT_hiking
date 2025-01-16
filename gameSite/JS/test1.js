@@ -8,7 +8,7 @@ canvas.width = window.innerWidth;
 canvas.height = window.innerHeight;
 
 var w = window.innerHeight * 0.97;
-var h = window.innerWidth * 0.018;
+var h = window.innerWidth * 0.013;
 
 var layers = [
     { src: 'img/cloud_lonely.png', speed: 1 }, //smaller speed number slower it's in the background
@@ -45,10 +45,10 @@ function draw() {
         }
         else if (index==2){
             //Draw the first instance of the image
-        ctx.drawImage(img, offset[index], w, 300, 25);
+        ctx.drawImage(img, offset[index], w, 600, 25);
 
         // Draw the second instance for seamless looping
-        ctx.drawImage(img, offset[index] + canvas.width, w, 300, 25);
+        ctx.drawImage(img, offset[index] + canvas.width, w, 600, 25);
         }
         offset[index] -= speed;
 
