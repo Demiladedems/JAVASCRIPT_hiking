@@ -8,11 +8,12 @@ canvas.width = window.innerWidth;
 canvas.height = window.innerHeight;
 
 var w = window.innerHeight * 0.97;
+var h = window.innerWidth * 0.018;
 
 var layers = [
     { src: 'img/cloud_lonely.png', speed: 1 }, //smaller speed number slower it's in the background
     { src: 'img/glacial_mountains.png', speed: 2 }, // middle layer goes at a slightly faster speed 
-    { src: 'img/Ice_Platform.png', speed: 30 } // foreground and it moves the fastest
+    { src: 'img/Ice_Platform.png', speed: h } // foreground and it moves the fastest
 ]
 
 var images = []; //array that holds the images for each layer after loop
