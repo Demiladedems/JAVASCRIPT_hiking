@@ -4,7 +4,7 @@ let timerJump = null;
 document.addEventListener("DOMContentLoaded", function(){
     const hiker = document.querySelector(".character img");
     if (!hiker.style.top) {
-        hiker.style.top = "600px";
+        hiker.style.top = "70%";
     }
 
     document.addEventListener("keydown", function(check){
@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", function(){
 function jump(){
     const hiker = document.querySelector(".character img");
     let base = parseInt(hiker.style.top);
-    let jumpdistance = base - 250;
+    let jumpdistance = base - 50;
     let falldistance = base;
     if(jumping == false){
         jumping = true;
@@ -45,9 +45,9 @@ function ascend(jdistance, fdistance) {
     if(hikerY >= (fdistance+(jdistance/2))) {hiker.src = "../img/HikerJumpf2.png";}
     */
     timerJump = setInterval(function() {
-        if (direction === "+") {hikerY-=2;}
-        if (direction === "-") {hikerY+=2;}
-        hiker.style.top = hikerY + "px";
+        if (direction === "+") {hikerY-=0.5;}
+        if (direction === "-") {hikerY+=0.5;}
+        hiker.style.top = hikerY + "%";
         if (hikerY == jdistance) {
             direction = "-";
         }
